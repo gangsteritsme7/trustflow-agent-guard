@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trustflow-agent-guard"
+version = "0.2.0"
+description = "Dependency-free policy gate and router for tool-using AI agents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["agent", "policy", "security", "tool-calling"]
+dependencies = []
+
+[project.scripts]
+trustflow-demo = "trustflow:main"
+
+[project.urls]
+Repository = "https://github.com/gangsteritsme7/trustflow-agent-guard"
+Issues = "https://github.com/gangsteritsme7/trustflow-agent-guard/issues"
+
+[tool.setuptools]
+py-modules = ["trustflow", "trustflow_adapters"]
